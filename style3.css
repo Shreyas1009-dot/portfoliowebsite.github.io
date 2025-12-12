@@ -1,0 +1,25 @@
+body{
+    background-color: #1470AF;
+}
+
+h1{
+    color: white;
+    text-align: left;
+    font-family:'Times New Roman', Times;
+    margin-bottom: 70px;
+    font-size: 35px;
+}
+
+p{
+    color: white;
+    font-family: Times New Roman;
+    font-size:20px;
+    text-align: left;
+    overflow: auto;
+}
+h2{
+    color:white;
+    font-family: Times New Roman;
+    font-size: 28px;
+    font-weight: bold;
+}

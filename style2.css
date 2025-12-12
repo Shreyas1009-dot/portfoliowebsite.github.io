@@ -1,0 +1,50 @@
+body{
+    background-color: #1470AF;
+}
+
+h1{
+    color: white;
+    text-align: left;
+    font-family:'Times New Roman', Times;
+    margin-bottom: 70px;
+    font-size: 35px;
+}
+h2{
+    color: white;
+    font-family: Times New Roman;
+    font-size: 28px;
+    font-weight: bold;
+}
+p{
+    color: white;
+    font-family: Times New Roman;
+    text-align: left;
+    overflow: auto;
+
+}
+.github-box{
+    background: white;
+    padding:20px;
+    text-align: center;
+    margin: 20px auto;
+    border-radius: 4px;
+    max-width: 400px;
+    width: fit-content;
+}
+
+.github-box p{
+    color: #1470AF;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px auto;
+}
+
+.github-box p:hover {
+    text-decoration: underline;
+}
+
+.github-box a:hover {
+    text-decoration: underline;
+}
